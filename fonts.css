@@ -1,0 +1,22 @@
+/* SPDX-License-Identifier: MIT */
+@font-face {
+  font-family: "Polar-shui";
+  src: url("fonts/Polar-shui.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "polar-shui-chao";
+  src: url("fonts/polar-shui-chao.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "polar-shui-kai";
+  src: url("fonts/polar-shui-kai.woff2") format("woff2");
+  font-display: swap;
+}
+
+.polar-shui { font-family: "Polar-shui", sans-serif; }
+.polar-shui-chao { font-family: "polar-shui-chao", sans-serif; }
+.polar-shui-kai { font-family: "polar-shui-kai", sans-serif; }

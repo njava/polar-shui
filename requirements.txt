@@ -1,0 +1,6 @@
+fonttools[woff]>=4.55,<5
+numpy>=1.25,<3
+opencv-python-headless>=4.5,<6
+Pillow>=10
+scikit-image>=0.24,<1
+scipy>=1.11,<2

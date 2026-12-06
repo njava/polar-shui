@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 256 256">
+  <title>书 · Book · 韦宗林字表 249</title>
+  <rect width="256" height="256" fill="white"/>
+  <g fill="none" stroke="#181818" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M122 62 L151 74 Q112 129 56 198 L25 183 Q80 122 122 62 Z"/>
+    <path d="M204 67 L233 81 Q180 139 124 211 L97 195 Q150 120 204 67 Z"/>
+    <path d="M80 82 L62 89 L61 105 Q72 114 87 112
+             Q121 107 143 115 Q161 120 175 115 L212 115
+             L220 142 Q220 149 198 157"/>
+  </g>
+</svg>
