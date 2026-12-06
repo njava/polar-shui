@@ -1,57 +1,59 @@
-# 泐睢字藏 · Polar-shui 水书字库
+# 泐睢字藏 · Polar-shui fonts for the Sui script
 
-[English](README.en.md) · [水书的历史与流传](BACKGROUND.md) · [字样预览](specimen.html) · [编码表](encoding.tsv) · [致谢](ACKNOWLEDGMENTS.md) · [许可说明](LICENSE.md)
+**English** · [中文](README.zh-CN.md)
 
-泐睢字藏（Polar-shui）整理水族传统文字水书，为贵州少数民族文字研究、教学和排版提供字体与编码表。“泐睢”是水书的水语名称，两个汉字的普通话读音分别是**泐（lè）**、**睢（suī）**。“字藏”取汇集、保存字形之意。
+[The Sui script and its manuscript tradition](BACKGROUND.en.md) · [Specimen](specimen.html) · [Character map](encoding.tsv) · [Acknowledgments](ACKNOWLEDGMENTS.md) · [Licensing](LICENSE.md)
 
-Polar-shui 3.0 收录 **1,835 个独立编码的水书字形**，提供原体、行草和楷书。三款字体共用 Polar 编码，也都能显示 WSF 1.000 的 471 个旧码。同一段水书可以直接换字体。
+Polar-shui is a collection of fonts and a character map for Shuishu (水书), the traditional script of the Sui people (水族) of Guizhou, China. The Chinese project name pairs 泐睢, the Sui name for the script, with 字藏, a collection of written forms. In Mandarin, 泐 is pronounced *lè* and 睢 is pronounced *suī*.
 
-| 书体 | 字体菜单中的名称 | 桌面版 | 网页版 |
+Polar-shui 3.0 includes **1,835 individually encoded Sui script forms** in three typefaces. All three share the same Polar character map and support the 471 legacy WSF 1.000 codes. You can change the typeface without converting the text.
+
+| Design | Family in the font menu | Desktop | Web |
 | --- | --- | --- | --- |
-| 原体 | Polar-shui | [TTF](fonts/Polar-shui.ttf) | [WOFF2](fonts/Polar-shui.woff2) |
-| 行草 | polar-shui-chao | [TTF](fonts/polar-shui-chao.ttf) | [WOFF2](fonts/polar-shui-chao.woff2) |
-| 楷书 | polar-shui-kai | [TTF](fonts/polar-shui-kai.ttf) | [WOFF2](fonts/polar-shui-kai.woff2) |
+| Original | Polar-shui | [TTF](fonts/Polar-shui.ttf) | [WOFF2](fonts/Polar-shui.woff2) |
+| Running cursive | polar-shui-chao | [TTF](fonts/polar-shui-chao.ttf) | [WOFF2](fonts/polar-shui-chao.woff2) |
+| Regular brush script | polar-shui-kai | [TTF](fonts/polar-shui-kai.ttf) | [WOFF2](fonts/polar-shui-kai.woff2) |
 
-## “泐睢”的水书字形
+## Sui signs for the two parts of 泐睢
 
-《汉水词典》第 183 页给“水书”整词注音为 **le¹ sui³**。其中 *le¹* 表示“书、文字”，*sui³* 是水族的自称。韦宗林《释读旁落的文明：水族文字研究》的字表收有这两个意思的水书单字。下图按字表重绘，Polar-shui 3.0 尚未按这两个义项登记字码。当前核到的材料里，还没有一处把两字连写并标为“泐睢”的原文。[国家图书馆“中国记忆”《水书》](https://memory.nlc.cn/topic/resource/85) · [韦宗林字表对照，第 290–291 页](https://www.unicode.org/wg2/docs/n4956-Shuishu-repertoire.pdf#page=290)
+The *Chinese–Sui Dictionary* (《汉水词典》, p. 183) gives **le¹ sui³** for the name of the script. The first syllable means “book” or “writing,” and the second is the Sui people’s name for themselves. Wei Zonglin’s glossary records signs for both meanings. The drawings below illustrate the individual entries. Polar-shui 3.0 has no code points registered under these meanings. We have yet to find a passage that writes the two signs together and identifies the sequence as *le¹ sui³*. [National Library of China, “Shuishu”](https://memory.nlc.cn/topic/resource/85) · [Wei’s glossary in the comparative repertoire, pp. 290–291](https://www.unicode.org/wg2/docs/n4956-Shuishu-repertoire.pdf#page=290)
 
-| 名称中的音节 | 水书单字示意 | 字表条目 |
+| Syllable in the name | Sui sign | Glossary entry |
 | --- | --- | --- |
-| 泐 · *le¹* | ![水书字形，义为书](figures/wzl-249-book.svg) | 第 249 条「书」 |
-| 睢 · *sui³* | ![水书字形，义为水族](figures/wzl-266-sui.svg) | 第 266 条「睢」，指水族。第 248 条另列「濉」形 |
+| 泐 · *le¹* | ![Sui sign meaning book](figures/wzl-249-book.svg) | No. 249, 书 “book” |
+| 睢 · *sui³* | ![Sui sign for the Sui people](figures/wzl-266-sui.svg) | No. 266, 睢 “Sui people.” No. 248 records another form under 濉 |
 
-## 第一次使用
+## Try the fonts
 
-1. 在 Windows 或 macOS 双击所需 TTF 并选择安装。Linux 可将 TTF 放入 `~/.local/share/fonts/` 后运行 `fc-cache -f`。
-2. 在文字编辑器中选择对应字体。用水语输入法的 **Polar 水书** 模式输入中文并选字，或从 [encoding.tsv](encoding.tsv) 的 `character` 列复制一个水书字符。键入汉字“春”与输入水书的“春”会得到不同的字符。
-3. 在已有文档中选中水书文字并切换三种书体即可比较字样。交换纯文本时，请一起注明 **Polar-shui 3.0 / UTF-8**。收件人需要能显示这些私用码的字体，否则可能看到方框。
+1. On Windows or macOS, double-click a TTF and choose Install. On Linux, copy the TTF to `~/.local/share/fonts/` and run `fc-cache -f`.
+2. Select the family in your editor. In the Sui input method, use the **Polar 水书** mode to look up and select a Sui character by its Chinese meaning. You can also copy a character from the `character` column of the [map](encoding.tsv). Typing the Chinese character 春 directly produces the Han character for “spring.”
+3. Select your Sui text and switch families to compare the three designs. When sharing plain text, identify the encoding as **Polar-shui 3.0 / UTF-8**. A reader needs a font that implements the same private-use mapping to see the characters.
 
-## 在网页中使用
+## Use on the web
 
-将 [fonts.css](fonts.css) 和完整的 `fonts/` 目录放在同一级。下面一行用楷书显示水书的“春夏秋冬”。把类名改为 `polar-shui` 或 `polar-shui-chao`，即可换用原体或行草。
+Place [fonts.css](fonts.css) next to the entire `fonts/` directory. This example displays “spring, summer, autumn, winter” in the regular brush style. Use the class `polar-shui` for the original or `polar-shui-chao` for running cursive.
 
 ```html
 <link rel="stylesheet" href="fonts.css">
 <span class="polar-shui-kai" style="font-size: 64px">&#xF001B;&#xF001C;&#xF001D;&#xF001E;</span>
 ```
 
-下载本目录后，在目录内运行 `python3 -m http.server 8000 --bind 127.0.0.1`，再用浏览器打开 `http://127.0.0.1:8000/specimen.html`。预览页同时显示三款书体，可直接选中并复制水书。
+To view and copy the same sample in all three typefaces, download this directory, run `python3 -m http.server 8000 --bind 127.0.0.1` inside it and open `http://127.0.0.1:8000/specimen.html` in your browser.
 
-## Polar-shui code 如何编码
+## How Polar-shui code works
 
-每个登记字形有一个永久编号 `PS-nnnnnn`，末尾六位是从 1 起算的**十进制**序号。它对应的码位为 `0xF0000 + 序号 − 1`。本版从 `PS-000001 / U+F0000` 排至 `PS-001835 / U+F072A`，位于 Unicode 第 15 平面的补充私用区 A。字义由项目的编码表约定。新字形在末尾追加，既有编号保持稳定。一个汉义可以有多个水书字形，选用异体时请保留该字形自己的编号。[Unicode 私用区说明](https://www.unicode.org/faq/private_use.html)
+Each registered form has a permanent ID of the form `PS-nnnnnn`. The six digits give a **decimal** serial number starting at 1. Its code point is `0xF0000 + serial − 1`. Edition 3.0 runs from `PS-000001 / U+F0000` through `PS-001835 / U+F072A` in Unicode Supplementary Private Use Area-A on Plane 15. This project defines what the code points mean. New forms receive new numbers at the end of the register. Existing IDs stay stable. Several written forms can share a meaning, so preserve the ID of the form you intend to use. [Unicode private-use FAQ](https://www.unicode.org/faq/private_use.html)
 
-| 汉义 | 永久编号 | Polar 码位 | WSF 1.000 编号 | WSF 码位 |
+| Meaning | Permanent ID | Polar code point | WSF 1.000 ID | WSF code point |
 | --- | --- | --- | --- | --- |
-| 春 | PS-000028 | U+F001B | WSF-243 | U+E0F2 |
-| 夏 | PS-000029 | U+F001C | WSF-315 | U+E13A |
-| 秋 | PS-000030 | U+F001D | WSF-307 | U+E132 |
-| 冬 | PS-000031 | U+F001E | WSF-135 | U+E086 |
+| Spring 春 | PS-000028 | U+F001B | WSF-243 | U+E0F2 |
+| Summer 夏 | PS-000029 | U+F001C | WSF-315 | U+E13A |
+| Autumn 秋 | PS-000030 | U+F001D | WSF-307 | U+E132 |
+| Winter 冬 | PS-000031 | U+F001E | WSF-135 | U+E086 |
 
-[encoding.tsv](encoding.tsv) 使用 UTF-8，以制表符分列。每行依次是永久编号、Polar 码位、可复制的字符、WSF 编号、WSF 码位。后两列有值的 471 行是兼容映射，其余 1,364 行留空。WSF 码位按 `0xE000 + WSF序号 − 1` 计算，范围为 `U+E000–U+E1D6`。**WSF 序号与 Polar 序号须查表对应**。例如两个“春”的码位在本字体中显示同一字形，纯文本比较时却是不同的字符。
+[encoding.tsv](encoding.tsv) is a UTF-8 tab-separated file. Its columns hold the permanent ID, Polar code point, literal character, WSF ID and WSF code point. The two WSF columns identify 471 aliases and are empty for the other 1,364 forms. WSF uses `0xE000 + WSF serial − 1` in the range `U+E000–U+E1D6`. **Look up the relation between a WSF serial and a Polar serial in the table.** The two codes for “spring” display the same glyph in these fonts but compare as different characters in plain text.
 
-Python 示例将已知采用 WSF 的旧文本转为 Polar，并保留其他字符。反向转换时，仅转换表中有 WSF 对应项的字符。请先确认旧文本使用的是 WSF，其他私用区字体也可能占用同一段码位。
+This Python example converts known WSF input to Polar and leaves other characters intact. The reverse map converts only forms that have a WSF alias. Check the encoding of legacy text first, as other private-use fonts can assign different characters to the same code points.
 
 ```python
 import csv
@@ -68,21 +70,21 @@ polar_to_wsf = {polar: wsf for wsf, polar in wsf_to_polar.items()}
 assert spring.translate(polar_to_wsf) == chr(0xE0F2)
 ```
 
-JavaScript 中可用 `String.fromCodePoint(0xF001B)` 生成“春”，用 `text.codePointAt(0)` 读取码位。逐字处理可使用 `for (const ch of text)`。一个 Polar 字符在 UTF-16 中占两个代码单元。
+In JavaScript, use `String.fromCodePoint(0xF001B)` to create “spring” and `text.codePointAt(0)` to read a code point. Iterate with `for (const ch of text)`. Each Polar character occupies two UTF-16 code units.
 
-## 编辑、重建与校验
+## Edit, rebuild and verify
 
-原体 TTF 含可编辑的 TrueType 二次曲线，可用 FontForge 打开。随包提供行草与楷书的生成代码。在本目录用 Python 3.12 运行以下命令，生成的两套 TTF 和 WOFF2 会写入 `build/`。
+The original TTF contains editable TrueType quadratic outlines and can be opened in FontForge. The package includes the code for the running cursive and regular brush designs. Run these commands with Python 3.12 from this directory to write both TTF and WOFF2 pairs into `build/`.
 
 ```sh
 python -m pip install -r requirements.txt
 python -m polar_shui.calligraphy fonts/Polar-shui.ttf build/
 ```
 
-在 Linux 上运行 `sha256sum -c SHA256SUMS`，在 macOS 上运行 `shasum -a 256 -c SHA256SUMS`，可校验本包文件。套装版本为 3.0，原体内部版本为 3.000，行草与楷书的内部版本为 1.000。
+To verify the files, run `sha256sum -c SHA256SUMS` on Linux or `shasum -a 256 -c SHA256SUMS` on macOS. The package edition is 3.0. The original face reports version 3.000 internally, and each brush face reports 1.000.
 
-## 致谢与许可
+## Acknowledgments and licensing
 
-感谢传承、抄录和讲解水书的水书先生、水族社区成员，以及参与译注、编纂和字符整理的各位作者。[致谢与参考文献](ACKNOWLEDGMENTS.md)
+We thank the Sui communities and manuscript specialists who preserve, copy and teach the script, and the authors, translators and editors who have made it accessible to readers. [Acknowledgments and bibliography](ACKNOWLEDGMENTS.md)
 
-我们开发的 Polar-shui 字体软件采用 **SIL Open Font License 1.1（OFL）**。项目文档和编码表的原创部分采用 CC BY 4.0，示例与书体生成代码采用 MIT。[字体许可全文](licenses/OFL-1.1.txt) · [各文件的许可说明](LICENSE.md)
+We release the Polar-shui font software we develop under the **SIL Open Font License 1.1 (OFL)**. CC BY 4.0 covers our original documentation and character-map contributions. MIT covers the examples and brush-style build code. [Font license](licenses/OFL-1.1.txt) · [License scope](LICENSE.md)

@@ -1,6 +1,6 @@
 # 水书的历史与流传
 
-[English](BACKGROUND.en.md) · [返回字体说明](README.md)
+[English](BACKGROUND.en.md) · [返回字体说明](README.zh-CN.md)
 
 在贵州南部的水族村寨，遇到婚嫁、营建或祭祀，人们传统上会请水书先生查阅卷本、推算时日。先生翻到相应条目，结合师承的知识，用水语讲解或诵读。水语所称的“泐睢”，汉译为“水书”，既指水族的传统文字，也指用这种文字写成的书。[中国非物质文化遗产网《水书习俗》](https://www.ihchina.cn/project_details/15068/) · [国家民委《水族概况》](https://www.neac.gov.cn/seac/ztzl/shuiz/gk.shtml)
 
