@@ -1,6 +1,6 @@
 # The Sui script and its manuscript tradition
 
-[中文](BACKGROUND.md) · [Back to the font guide](README.md)
+[中文](BACKGROUND.md) · [Back to the font guide](README.en.md)
 
 In Sui villages in southern Guizhou, a family preparing for a wedding, the construction of a house or a ritual might consult a *shuishu xiansheng*, a specialist in Sui manuscripts. The specialist looks up the occasion, works out a suitable time and explains or recites the passage in Sui. The Sui term rendered in Chinese as 泐睢 refers both to the traditional script and to the books written in it. The Chinese name for both is *Shuishu* (水书). [China Intangible Cultural Heritage, “Shuishu customs”](https://www.ihchina.cn/project_details/15068/) · [National Ethnic Affairs Commission, overview of the Sui](https://www.neac.gov.cn/seac/ztzl/shuiz/gk.shtml)
 
